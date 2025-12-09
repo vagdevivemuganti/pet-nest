@@ -1,0 +1,235 @@
+.grooming-page {
+  font-family: "Poppins", sans-serif;
+  background-color: #f8f8f8;
+  color: #333;
+}
+
+
+.intro-banner {
+  background: linear-gradient(135deg, #6a11cb, #9d4edd);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+  border-radius: 12px;
+  margin: 40px auto;
+  max-width: 1200px;
+  position: relative;
+  overflow: hidden;
+}
+
+.intro-banner h1 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+}
+
+.intro-banner p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+}
+
+.btn-primary {
+  background-color: #fff;
+  color: #6a11cb;
+  font-weight: 600;
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: #e0d6f8;
+}
+
+.btn-secondary {
+  background-color: #6a11cb;
+  color: #fff;
+  font-weight: 600;
+  padding: 8px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.btn-secondary:hover {
+  background-color: #9d4edd;
+}
+
+
+.highlights {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.highlights h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #6a11cb;
+}
+
+.highlight-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.highlight-card {
+  flex: 0 0 220px;
+  background: linear-gradient(135deg, #f3e5ff, #e0d6f8);
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  transition: transform 0.3s, background 0.3s;
+  text-align: center;
+}
+
+.highlight-card:hover {
+  transform: translateY(-5px);
+  background: linear-gradient(135deg, #e0d6f8, #d1b3ff);
+}
+
+.highlight-card .icon {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #6a11cb;
+}
+
+
+.grooming-gallery {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.grooming-gallery h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #6a11cb;
+}
+
+.gallery-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.gallery-card {
+  flex: 0 0 200px;
+  height: 150px;
+  background: linear-gradient(135deg, #f3e5ff, #e0d6f8);
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Packages Section */
+.grooming-packages {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.grooming-packages h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #6a11cb;
+}
+
+.packages-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  justify-items: center;
+}
+
+.package-card {
+  background: linear-gradient(135deg, #f3e5ff, #e0d6f8);
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.package-card.popular {
+  border: 3px solid #6a11cb;
+}
+
+.package-card:hover {
+  transform: translateY(-5px);
+  background: linear-gradient(135deg, #e0d6f8, #d1b3ff);
+}
+
+.package-card .price {
+  font-weight: 600;
+  color: #333;
+}
+
+
+.grooming-cta {
+  background: linear-gradient(135deg, #6a11cb, #9d4edd);
+  color: #fff;
+  text-align: center;
+  padding: 60px 20px;
+  border-radius: 12px;
+  margin: 40px auto;
+  max-width: 1200px;
+}
+
+
+.booking-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.booking-content {
+  background: #fff;
+  padding: 40px;
+  border-radius: 16px;
+  max-width: 500px;
+  width: 90%;
+  text-align: center;
+}
+
+.booking-content input,
+.booking-content select {
+  width: 100%;
+  padding: 10px;
+  margin: 12px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+
+@media (max-width: 768px) {
+  .highlight-cards, .gallery-grid, .packages-grid {
+    grid-template-columns: 1fr;
+    flex-direction: column;
+  }
+
+  .modal-buttons {
+    flex-direction: column;
+  }
+}

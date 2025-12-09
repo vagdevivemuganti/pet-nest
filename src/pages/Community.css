@@ -1,0 +1,178 @@
+.community-page {
+  font-family: "Poppins", sans-serif;
+  background-color: #f8f8f8;
+  color: #333;
+  padding: 20px;
+}
+
+
+.community-banner {
+  background: linear-gradient(135deg, #6a11cb, #9d4edd);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+  border-radius: 12px;
+  margin: 40px auto;
+  max-width: 1200px;
+}
+.community-banner h1 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+}
+.community-banner p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+}
+.community-banner .btn-primary {
+  background-color: #fff;
+  color: #6a11cb;
+  font-weight: 600;
+  padding: 12px 25px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.community-banner .btn-primary:hover {
+  background-color: #e0d6f8;
+}
+
+
+.subscribe-notification {
+  margin-top: 15px;
+  padding: 12px 20px;
+  background: white;
+  color: #6a11cb;
+  border-radius: 8px;
+  font-weight: bold;
+  display: inline-block;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+
+.community-features {
+  padding: 60px 20px;
+  text-align: center;
+}
+.community-features h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #6a11cb;
+}
+.features-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+.feature-card {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f3e5ff, #e0d6f8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #6a11cb;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+  cursor: pointer;
+}
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Member Spotlights */
+.member-spotlights {
+  padding: 60px 20px;
+  text-align: center;
+}
+.member-spotlights h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #6a11cb;
+}
+.spotlight-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+.spotlight-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 16px;
+  width: 220px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+.spotlight-card:hover {
+  transform: translateY(-5px);
+}
+.pet-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin: 0 auto 15px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.pet-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.like-btn {
+  background: #f7f7f7;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-weight: bold;
+  transition: all 0.2s;
+}
+.like-btn:hover {
+  transform: scale(1.05);
+}
+.like-btn.liked {
+  background: #ff4d4f;
+  color: white;
+}
+
+/* CTA Section */
+.community-cta {
+  background: linear-gradient(135deg, #6a11cb, #9d4edd);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  border-radius: 12px;
+  margin: 40px auto;
+  max-width: 1200px;
+}
+.community-cta h2 {
+  font-size: 2rem;
+  margin-bottom: 25px;
+}
+.community-cta .btn-primary {
+  background-color: #fff;
+  color: #6a11cb;
+}
+.community-cta .btn-primary:hover {
+  background-color: #e0d6f8;
+}
+
+
+@media (max-width: 768px) {
+  .features-grid, .spotlight-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}

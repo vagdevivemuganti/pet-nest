@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Lucy",
+    "petName": "Max",
+    "description": "Sharing their adventure in the park.",
+    "image": "https://via.placeholder.com/120"
+  },
+  {
+    "id": 2,
+    "name": "Bella",
+    "petName": "Charlie",
+    "description": "Enjoying grooming sessions together.",
+    "image": "https://via.placeholder.com/120"
+  },
+  {
+    "id": 3,
+    "name": "Milo",
+    "petName": "Daisy",
+    "description": "Celebrating birthdays with friends.",
+    "image": "https://via.placeholder.com/120"
+  }
+]

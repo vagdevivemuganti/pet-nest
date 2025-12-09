@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Premium Dog Food",
+    "price": 500,
+    "image": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 2,
+    "name": "Chew Toy Set",
+    "price": 300,
+    "image": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 3,
+    "name": "Cat Scratching Post",
+    "price": 800,
+    "image": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 4,
+    "name": "Pet Shampoo",
+    "price": 200,
+    "image": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 5,
+    "name": "Dog Leash",
+    "price": 350,
+    "image": "https://via.placeholder.com/150"
+  },
+  {
+    "id": 6,
+    "name": "Cat Toy Ball",
+    "price": 150,
+    "image": "https://via.placeholder.com/150"
+  }
+]

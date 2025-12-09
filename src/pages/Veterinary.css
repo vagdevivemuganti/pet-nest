@@ -1,0 +1,237 @@
+.veterinary-page {
+  font-family: "Poppins", sans-serif;
+  background-color: #f9f6ff;
+  color: #333;
+  position: relative;
+  overflow: hidden;
+}
+
+.floating-icons span {
+  position: absolute;
+  font-size: 2.2rem;
+  opacity: 0.15;
+  animation: floaty 10s infinite ease-in-out;
+}
+
+@keyframes floaty {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+
+.icon-0 { top: 5%; left: 10%; animation-delay: 0s; }
+.icon-1 { top: 20%; left: 85%; animation-delay: 1s; }
+.icon-2 { top: 40%; left: 25%; animation-delay: 2s; }
+.icon-3 { top: 65%; left: 75%; animation-delay: 3s; }
+.icon-4 { top: 80%; left: 15%; animation-delay: 4s; }
+.icon-5 { top: 10%; left: 70%; animation-delay: 2.5s; }
+.icon-6 { top: 55%; left: 50%; animation-delay: 1.2s; }
+.icon-7 { top: 35%; left: 60%; animation-delay: 3.3s; }
+.icon-8 { top: 90%; left: 40%; animation-delay: 4.5s; }
+.icon-9 { top: 75%; left: 90%; animation-delay: 5s; }
+.icon-10 { top: 25%; left: 5%; animation-delay: 1.7s; }
+.icon-11 { top: 60%; left: 30%; animation-delay: 3.8s; }
+.icon-12 { top: 45%; left: 80%; animation-delay: 2.4s; }
+.icon-13 { top: 15%; left: 50%; animation-delay: 0.8s; }
+.icon-14 { top: 85%; left: 60%; animation-delay: 4.8s; }
+.icon-15 { top: 5%; left: 60%; animation-delay: 4.8s; }
+
+.vet-banner {
+  background: linear-gradient(135deg, #6a11cb, #9d4edd);
+  color: white;
+  text-align: center;
+  padding: 90px 20px;
+  border-radius: 16px;
+  margin: 40px auto;
+  max-width: 1200px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+}
+
+
+.vet-services {
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.vet-services h2 {
+  color: #6a11cb;
+  margin-bottom: 40px;
+}
+
+.services-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.service-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 25px;
+  width: 230px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(106, 17, 203, 0.25);
+}
+
+.icon-circle {
+  background: linear-gradient(135deg, #f3e5ff, #e0d6f8);
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  margin: 0 auto 15px auto;
+  color: #6a11cb;
+}
+
+.vet-team {
+  text-align: center;
+  padding: 70px 20px;
+  background: #fefbff;
+}
+
+.vet-team h2 {
+  color: #6a11cb;
+  margin-bottom: 40px;
+}
+
+.team-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.team-card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  padding: 25px;
+  width: 260px;
+  transition: transform 0.3s;
+}
+
+.team-card:hover {
+  transform: translateY(-8px);
+}
+
+.team-photo {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  margin: 0 auto 15px auto;
+  background: linear-gradient(135deg, #e0d6f8, #f3e5ff);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  font-size: 2.5rem;
+  color: #6a11cb;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.role {
+  color: #9d4edd;
+  font-weight: 600;
+}
+
+.about {
+  font-size: 0.9rem;
+  margin-top: 8px;
+  color: #ffffff;
+}
+
+
+.vet-cta {
+  background: linear-gradient(135deg, #6a11cb, #9d4edd);
+  color: #fff;
+  text-align: center;
+  padding: 70px 20px;
+  border-radius: 16px;
+  margin: 50px auto;
+  max-width: 1200px;
+}
+
+.booking-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.booking-content {
+  background: #fff;
+  padding: 40px;
+  border-radius: 16px;
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+  animation: popup 0.3s ease;
+}
+
+.booking-content h2 {
+  color: #6a11cb;
+  margin-bottom: 20px;
+}
+
+.booking-content form input,
+.booking-content form select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+@keyframes popup {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+
+.btn-primary {
+  background: #fff;
+  color: #6a11cb;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #e0d6f8;
+}
+
+.btn-secondary {
+  background: #f3e5ff;
+  color: #6a11cb;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .services-grid, .team-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+}

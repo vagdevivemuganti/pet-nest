@@ -1,0 +1,4 @@
+[
+  { "id": 1, "name": "Dog Shampoo", "price": 299, "image": "dog.png" },
+  { "id": 2, "name": "Cat Toy", "price": 149, "image": "cat.png" }
+]
